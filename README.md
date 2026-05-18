@@ -1,2 +1,2 @@
-# ObstacleAdventure
- A flappy bird inspired game.
+# obstacle-adventure-android
+A flappy bird inspired game.
